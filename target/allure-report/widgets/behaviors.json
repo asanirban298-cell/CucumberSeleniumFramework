@@ -1,0 +1,1 @@
+{"total":3,"items":[{"uid":"56c8a2bd6ba3a6cd066e8121b35773c9","name":"Search and place the order for Products","statistic":{"failed":0,"broken":1,"skipped":0,"passed":0,"unknown":0,"total":1}},{"uid":"694fcbb9917e553f37c7a2f796f2108f","name":"Select and add product to cart","statistic":{"failed":0,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":1}}]}

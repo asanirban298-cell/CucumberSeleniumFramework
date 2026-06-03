@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","35152","Search Experience for product search in both home and Top Deals page","","2026-05-06","broken","2026-05-06","","Search and place the order for Products","Search Experience for product search in both home and Top Deals page",""
+"","35591","Search Experience for product search in both home and Top Deals page","","2026-05-06","passed","2026-05-06","","Search and place the order for Products","Search Experience for product search in both home and Top Deals page",""
+"","5","setUpClass","Surefire suite","2026-05-06","broken","2026-05-06","cucumberOptions.TestNGTestRunner","Surefire test","cucumberOptions.TestNGTestRunner","setUpClass"
+"","49174","Search Experience for product search in both home and Top Deals page","","2026-05-06","passed","2026-05-06","","Select and add product to cart","Search Experience for product search in both home and Top Deals page",""

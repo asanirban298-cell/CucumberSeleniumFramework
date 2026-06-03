@@ -19,7 +19,6 @@ import utils.TestContextSetup;
 
 public class LandingPageStepDefinition {
 
-	public WebDriver driver;
 	TestContextSetup testContextSetup;
 	LandingPage landingPage;
 

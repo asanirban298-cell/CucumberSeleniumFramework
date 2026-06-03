@@ -1,0 +1,1 @@
+[{"name":"Jenkins","type":"jenkins","url":"http://localhost:8080/","buildOrder":22,"buildName":"CucumberFramework #22","buildUrl":"http://localhost:8080/job/CucumberFramework/22/display/redirect","reportName":"Allure Report","reportUrl":"http://localhost:8080/job/CucumberFramework/22/allure"}]
